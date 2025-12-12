@@ -1,0 +1,120 @@
+# ---------------------------------------
+# PYTHON ARTIFACTS
+# ---------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+*.DS_Store
+
+# Byte-compiled
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+
+# ---------------------------------------
+# VIRTUAL ENVIRONMENTS
+# ---------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+
+# ---------------------------------------
+# IDE / EDITOR FILES
+# ---------------------------------------
+# VSCode
+.vscode/
+# PyCharm
+.idea/
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+
+# ---------------------------------------
+# LOGS & TEMP FILES
+# ---------------------------------------
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Streamlit
+.streamlit/
+
+# Cache
+.cache/
+__MACOSX/
+
+
+# ---------------------------------------
+# MLFLOW FILES
+# ---------------------------------------
+mlruns/
+mlflow.db
+mlflow.db-journal
+
+
+# ---------------------------------------
+# MODEL ARTIFACT DIRECTORIES
+# ---------------------------------------
+models/
+artifacts/
+reports/
+experiments/
+runs/
+
+# If you want to version the scripts inside /models but not big files:
+# models/*.joblib
+# models/*.pkl
+
+
+# ---------------------------------------
+# DATA FILES
+# ---------------------------------------
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.json
+
+# Keep schema/sample files if needed
+!data/sample/*
+!data/examples/*
+
+
+# ---------------------------------------
+# DOCKER / BUILD FILES
+# ---------------------------------------
+*.tar
+*.bak
+*.swp
+*.lock
+
+# Python build dirs
+build/
+dist/
+*.egg-info/
+
+
+# ---------------------------------------
+# STREAMLIT
+# ---------------------------------------
+.streamlit/
+
+
+# ---------------------------------------
+# ENVIRONMENT VARIABLES
+# ---------------------------------------
+.env
+.env.*
+*.secret
+*.key
+*.token

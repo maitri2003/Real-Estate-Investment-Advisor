@@ -1,0 +1,16 @@
+pandas>=1.5
+numpy>=1.24
+scikit-learn>=1.2
+xgboost>=1.7
+lightgbm>=4.0
+matplotlib>=3.6
+seaborn>=0.12
+streamlit>=1.20
+mlflow>=2.4
+joblib>=1.2
+shap>=0.42
+psycopg2-binary>=2.9   # if you plan Postgres in Docker
+python-dotenv>=1.0     # for loading .env secrets
+black==24.1.0
+ruff>=0.0.0
+pytest>=7.2
